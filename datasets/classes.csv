@@ -1,0 +1,8 @@
+id,classe,cor,codigos_mapbiomas
+1,Água,#2532e4,33 31
+2,Floresta,#1f8d49,3 6
+3,Savana,#7dc975,4
+4,Campo natural,#d6bc74,12 11 50
+5,Pastagem,#edde8e,15 21
+6,Agricultura,#e974ed,39 41 20 40 62 46 47 48 35 9
+7,Urbano e não vegetado,#d4271e,24 25 29 30 23
