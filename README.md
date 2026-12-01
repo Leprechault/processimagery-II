@@ -52,19 +52,95 @@ O script `tutorial/00a_baixar_dados_reais_gee.py` documenta como os dados orbita
 
 Legenda: 1 Água, 2 Floresta, 3 Savana, 4 Campo natural (inclui campos alagáveis do Pantanal), 5 Pastagem, 6 Agricultura, 7 Urbano e não vegetado (ver `datasets/classes.csv`).
 
-## Instalação e uso
+## Primeiros passos (para quem nunca usou Git)
 
-Requisitos: Python 3.10 ou superior e QGIS 3.22 LTR ou superior.
+O **Git** é um programa que baixa este repositório para o seu computador e, depois, atualiza os arquivos sempre que o professor publicar algo novo. O **GitHub** é o site onde o repositório fica guardado. Você não precisa criar conta no GitHub para baixar os dados.
+
+### Passo 1. Instalar o Git
+
+**Windows**
+
+1. Acesse https://git-scm.com/downloads/win e clique em **Click here to download** (versão 64 bits).
+2. Abra o arquivo baixado (`Git-....exe`) e clique em **Next** em todas as telas, mantendo as opções já marcadas, e por fim em **Install** e **Finish**.
+3. Abra o **Prompt de Comando**: aperte a tecla Windows, digite `cmd` e tecle Enter.
+4. Digite o comando abaixo e tecle Enter:
 
 ```
+git --version
+```
+
+Se aparecer algo como `git version 2.xx.x.windows.1`, o Git está instalado. Se aparecer "não é reconhecido como um comando interno", feche o Prompt de Comando, abra de novo e repita; se continuar, reinicie o computador.
+
+Alternativa no Windows 10 e 11: no Prompt de Comando, digite `winget install --id Git.Git -e --source winget`.
+
+**Linux (Ubuntu, Mint, Debian)**: abra o Terminal e digite `sudo apt install git`.
+
+**macOS**: abra o Terminal e digite `git --version`; se o Git não estiver instalado, o sistema oferece a instalação automaticamente.
+
+### Passo 2. Instalar o Python
+
+1. Acesse https://www.python.org/downloads/windows/ e baixe o instalador do Python 3.12 (**Windows installer (64-bit)**). As versões de 3.10 a 3.12 são as mais testadas com as bibliotecas da disciplina.
+2. Na primeira tela do instalador, **marque a caixa "Add python.exe to PATH"** (passo importante) e clique em **Install Now**.
+3. Alternativa no Windows 10 e 11: no Prompt de Comando, digite `winget install --id Python.Python.3.12 -e --source winget`.
+4. Confira no Prompt de Comando (aberto de novo após a instalação):
+
+```
+python --version
+```
+
+O QGIS 3.22 LTR ou superior também é necessário para as etapas de visualização (https://qgis.org).
+
+### Passo 3. Baixar o repositório (clonar)
+
+Escolha uma pasta para guardar a disciplina, por exemplo `Documentos`. No Prompt de Comando:
+
+```
+cd %USERPROFILE%\Documents
 git clone https://github.com/Leprechault/processimagery-II
+```
+
+O download tem cerca de 420 MB e pode levar alguns minutos. Ao final, existirá a pasta `Documentos\processimagery-II` com os dados e os scripts.
+
+### Passo 4. Preparar o ambiente Python (só na primeira vez)
+
+```
 cd processimagery-II
 python -m venv .venv
-.venv\Scripts\activate          # Linux/macOS: source .venv/bin/activate
+.venv\Scripts\activate
 pip install -r requirements.txt
+```
+
+O comando `activate` faz aparecer `(.venv)` no início da linha: isso indica que o ambiente da disciplina está ativo. No Linux e no macOS, use `source .venv/bin/activate` em vez de `.venv\Scripts\activate`.
+
+### Passo 5. Executar um script
+
+```
 cd tutorial
 python 01_fundamentos.py
 ```
+
+Os resultados (figuras e tabelas) são gravados na pasta `resultados`.
+
+### Nas próximas aulas: atualizar e voltar a trabalhar
+
+Sempre que for estudar, abra o Prompt de Comando e digite:
+
+```
+cd %USERPROFILE%\Documents\processimagery-II
+git pull
+.venv\Scripts\activate
+cd tutorial
+```
+
+O `git pull` baixa somente o que mudou desde a última vez. Se você alterou algum script e o `git pull` reclamar de "local changes", guarde suas alterações com `git stash`, rode `git pull` de novo e recupere-as com `git stash pop`. Para evitar esse problema, faça os exercícios numa cópia do script (por exemplo, `01_fundamentos_meu.py`).
+
+### Sem Git (alternativa)
+
+Se não conseguir instalar o Git, na página do repositório clique no botão verde **Code** e em **Download ZIP**, e depois extraia o arquivo (botão direito, **Extrair tudo**). Nesse caso, a cada atualização do professor será preciso baixar o ZIP inteiro de novo; por isso, o Git é o caminho recomendado.
+
+Documentação oficial do Git em português: https://git-scm.com/book/pt-br/v2
+
+## Uso dos scripts
 
 Execute os scripts na ordem de 01 a 10 (os scripts 08, 09 e 10 usam o modelo salvo pelo 04). Para refazer as capturas de tela no QGIS (testado no QGIS 3.22.6 LTR):
 
