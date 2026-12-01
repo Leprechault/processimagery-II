@@ -4,7 +4,7 @@ Tutorial 01 - Fundamentos de Processamento Digital de Imagens (dados reais de C�
 Docente: Alexandre dos Santos | IFMT Campus Cáceres
 
 Passos:
- 1. Ler uma captura de tela (print) de um visualizador SIG e recortar a área do mapa.
+ 1. Ler uma captura de tela (print) do QGIS e recortar a área do mapa.
  2. Inspecionar a matriz de pixels (dimensões, tipo, valores).
  3. Histogramas por banda e espaços de cor (RGB, HSV, Lab).
  4. Realce de contraste e filtragem espacial.
@@ -23,17 +23,23 @@ from skimage import color, exposure, filters
 from pdi2_utils import (DATASETS, NOMES, CLASSES, carregar_tile, carregar_s2, carregar_drone,
                         indices_rgb, indice_normalizado, esticar, salvar)
 
-# 1. Captura de tela inteira e recorte da área do mapa -----------------
-tela = np.asarray(Image.open(os.path.join(DATASETS, "telas_sig", "tela_05.png")).convert("RGB"))
-print("Tela capturada:", tela.shape, tela.dtype)
-mapa = tela[72:72 + 512, 14:14 + 512]          # o mapa foi desenhado em (x=14, y=72)
+# 1. Captura de tela do QGIS e recorte da área do mapa ---------------
+import json
+tela = np.asarray(Image.open(os.path.join(DATASETS, "telas_qgis", "tela_05.png")).convert("RGB"))
+pos = json.load(open(os.path.join(DATASETS, "telas_qgis", "posicao_mapa.json"), encoding="utf-8"))
+print("Tela do QGIS capturada:", tela.shape, tela.dtype, "| área do mapa:", pos)
+x, y, w, h = pos["x"], pos["y"], pos["largura"], pos["altura"]
+mapa = tela[y:y + h, x:x + w]                   # recorte da área do mapa na captura
+nb = np.where((mapa < 250).any(axis=2))            # descarta a margem branca do mapa
+mapa = mapa[nb[0].min():nb[0].max() + 1, nb[1].min():nb[1].max() + 1]
+print("Imagem recortada da tela:", mapa.shape)
 
-fig, ax = plt.subplots(1, 2, figsize=(10, 4.2), gridspec_kw={"width_ratios": [1.43, 1]})
+fig, ax = plt.subplots(1, 2, figsize=(13, 4.4), gridspec_kw={"width_ratios": [1.9, 1]})
 ax[0].imshow(tela)
-ax[0].add_patch(plt.Rectangle((14, 72), 512, 512, fill=False, ec="red", lw=2))
-ax[0].set_title("(a) Captura de tela do visualizador SIG")
+ax[0].add_patch(plt.Rectangle((x, y), w, h, fill=False, ec="red", lw=2))
+ax[0].set_title("(a) Captura de tela do QGIS 3.22 (Sentinel-2 e MapBiomas)")
 ax[1].imshow(mapa)
-ax[1].set_title("(b) Recorte do mapa: Cáceres, 512 x 512")
+ax[1].set_title("(b) Recorte da área do mapa")
 for a in ax:
     a.axis("off")
 salvar(fig, "fig01_tela_recorte.png")

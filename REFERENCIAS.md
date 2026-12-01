@@ -73,6 +73,10 @@ Somente materiais de universidades, artigos científicos revisados por pares e a
 - Ortomosaico RGB de drone (1 cm) das parcelas experimentais de forrageiras da escola, processado no OpenDroneMap.
 - IFMT CAMPUS CÁCERES. Voo com drone DJI Mavic 3M (RGB e multiespectral G, R, RE, NIR) sobre a pastagem do campus, 26/06/2025.
 
+## Software
+
+- QGIS DEVELOPMENT TEAM. QGIS Geographic Information System, versão 3.22 LTR. Open Source Geospatial Foundation. https://qgis.org
+
 ## Legislação
 
 - BRASIL. Lei nº 12.651, de 25 de maio de 2012 (Código Florestal), art. 4º - Áreas de Preservação Permanente.
