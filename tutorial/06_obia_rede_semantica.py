@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Tutorial 06 - Classificação Orientada a Objetos (GEOBIA) e Rede Semântica - Cáceres (MT)
-Docente: Alexandre dos Santos | IFMT Campus Cáceres
+Docente: Prof. Alexandre dos Santos | IFMT Campus Cáceres
 
 Etapas:
  1. Segmentar cada recorte do Sentinel-2 capturado da tela em objetos (Felzenszwalb).

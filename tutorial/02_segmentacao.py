@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Tutorial 02 - Segmentação de Imagens (Sentinel-2 de Cáceres capturado da tela)
-Docente: Alexandre dos Santos | IFMT Campus Cáceres
+Docente: Prof. Alexandre dos Santos | IFMT Campus Cáceres
 
 Técnicas: limiarização global (Otsu), agrupamento k-médias (k-means),
 crescimento de regiões por grafos (Felzenszwalb), superpixels SLIC e

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Tutorial 08 - Processamento de Imagens e Big Data (Cáceres - MT)
-Docente: Alexandre dos Santos | IFMT Campus Cáceres
+Docente: Prof. Alexandre dos Santos | IFMT Campus Cáceres
 
 A cena Sentinel-2 de 4.096 x 3.072 pixels (40,96 km x 30,72 km) é tratada como
 um "grande dado": nunca é carregada inteira na memória. Conceitos praticados:

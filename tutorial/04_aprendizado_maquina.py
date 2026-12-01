@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Tutorial 04 - Aprendizado de Máquina Aplicado a Imagens (Cáceres - MT)
-Docente: Alexandre dos Santos | IFMT Campus Cáceres
+Docente: Prof. Alexandre dos Santos | IFMT Campus Cáceres
 
 Classificação supervisionada pixel a pixel com Random Forest, SVM e k-NN.
 Atributos por pixel da captura de tela: RGB, HSV, Lab, ExG, VARI e média/desvio local 7 x 7.

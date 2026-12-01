@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Tutorial 07 - Redes Neurais Artificiais e Deep Learning (Sentinel-2 de Cáceres capturado da tela)
-Docente: Alexandre dos Santos | IFMT Campus Cáceres
+Docente: Prof. Alexandre dos Santos | IFMT Campus Cáceres
 
 Compara:
   - Perceptron multicamadas (MLP) com os 28 atributos calculados à mão;

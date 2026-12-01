@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Tutorial 01 - Fundamentos de Processamento Digital de Imagens (dados reais de Cáceres - MT)
-Docente: Alexandre dos Santos | IFMT Campus Cáceres
+Docente: Prof. Alexandre dos Santos | IFMT Campus Cáceres
 
 Passos:
  1. Ler uma captura de tela (print) do QGIS e recortar a área do mapa.

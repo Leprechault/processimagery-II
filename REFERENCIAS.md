@@ -1,7 +1,7 @@
 # Referências consultadas
 
 Disciplina: Processamento Digital de Imagens II - Técnico em Geoprocessamento - IFMT Campus Cáceres - Prof. Olegário Baldo
-Docente: Alexandre dos Santos
+Docente: Prof. Alexandre dos Santos
 
 Somente materiais de universidades, artigos científicos revisados por pares e a bibliografia do Plano de Ensino.
 

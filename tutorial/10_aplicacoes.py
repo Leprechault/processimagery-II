@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Tutorial 10 - Aplicações Práticas com dados reais de Cáceres (MT)
-Docente: Alexandre dos Santos | IFMT Campus Cáceres
+Docente: Prof. Alexandre dos Santos | IFMT Campus Cáceres
 
   1. Quadro de áreas por classe (mapa classificado x MapBiomas 2024).
   2. Área de Preservação Permanente (APP) do rio Paraguai (Lei 12.651/2012, art. 4º):

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Processamento Digital de Imagens II - IFMT Campus Cáceres
-Docente: Alexandre dos Santos
+Docente: Prof. Alexandre dos Santos
 
 Tutorial 00 (parte 1) - Visualização no QGIS e captura de tela (print-screen)
 

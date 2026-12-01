@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Tutorial 05 - Mineração de Dados e Seleção de Atributos
-Docente: Alexandre dos Santos | IFMT Campus Cáceres
+Docente: Prof. Alexandre dos Santos | IFMT Campus Cáceres
 
 A tabela de atributos das janelas (28 colunas) é minerada para descobrir
 quais atributos carregam informação e quais são redundantes:

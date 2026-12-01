@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Tutorial 09 - Avaliação de Classificações e Modelos (referência MapBiomas Coleção 10, 2024)
-Docente: Alexandre dos Santos | IFMT Campus Cáceres
+Docente: Prof. Alexandre dos Santos | IFMT Campus Cáceres
 
   - Matriz de confusão, exatidão global, índice Kappa, exatidões do
     produtor e do usuário, F1 e IoU por classe (recortes de teste).

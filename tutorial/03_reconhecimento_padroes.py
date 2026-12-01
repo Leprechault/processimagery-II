@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Tutorial 03 - Reconhecimento de Padrões (Sentinel-2 de Cáceres capturado da tela)
-Docente: Alexandre dos Santos | IFMT Campus Cáceres
+Docente: Prof. Alexandre dos Santos | IFMT Campus Cáceres
 
 Ideia central: cada janela (patch) de 32 x 32 pixels vira um vetor de
 atributos (padrão). Classificadores clássicos decidem a classe pela

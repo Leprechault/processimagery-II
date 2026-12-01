@@ -4,7 +4,7 @@ Funções de apoio usadas por todos os tutoriais da disciplina.
 Dados reais de Cáceres (MT): Sentinel-2 L2A de 19/07/2024 capturado por print-screen,
 referência MapBiomas Coleção 10 (2024), Landsat, Sentinel-1, NISAR e drone (pastagem do IFMT).
 Processamento Digital de Imagens II - IFMT Campus Cáceres
-Docente: Alexandre dos Santos
+Docente: Prof. Alexandre dos Santos
 """
 import glob
 import os
