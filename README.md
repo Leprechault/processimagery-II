@@ -4,7 +4,7 @@
 Curso Técnico em Geoprocessamento - Modalidade EaD - Período letivo 2026/02 - Turma 2026/02 (2º semestre) - 68 h
 **Docente: Prof. Alexandre dos Santos**
 
-Repositório com os dados e os tutoriais em Python do componente curricular. Todos os dados são **reais** e da região de **Cáceres (MT)**: a cidade, o rio Paraguai, a borda do Pantanal, pastagens, cerrado e a Província Serrana.
+Repositório com os dados e os tutoriais em Python do componente curricular. Todos os dados são da região de **Cáceres (MT)**: a cidade, o rio Paraguai, o Pantanal, pastagens, cerrado e morros.
 
 ## Conteúdo programático e scripts
 
